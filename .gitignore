@@ -1,0 +1,27 @@
+# downloaded by get_deps.cmd. nvidia's license does not allow passing its sdk on
+/deps/
+# the place for nvidia's nvngx_latewarp.dll, which must not be uploaded either
+/runtime/
+*.dll
+
+# built by build.cmd
+/bin/
+/build_obj/
+# made by package.cmd. the zip belongs into a github release, not into the repository
+/release/
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+
+# written while the mod or the tests run. logs contain folder names and with them your windows user name
+*.log
+ngx_logs/
+/tests/live_verify_*/
+__pycache__/
+
+# editors
+.vs/
+.vscode/
+.idea/

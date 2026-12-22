@@ -1,0 +1,3 @@
+* text=auto
+# cmd.exe needs CRLF line ends, also in the copy that people download as a zip
+*.cmd -text
